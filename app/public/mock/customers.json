@@ -1,0 +1,152 @@
+[
+  {
+    "id": "WALMART",
+    "name": "Walmart",
+    "contact": "logistics@walmart.com",
+    "tier": "Platinum",
+    "preferredCommunication": "email",
+    "recentInteractions": [
+      {
+        "date": "2025-10-15T14:30:00Z",
+        "type": "call",
+        "summary": "Discussed Q4 volume projections and need for proactive alerts during peak season. Customer emphasized importance of transparency when disruptions occur.",
+        "sentiment": "positive",
+        "tags": ["proactive-communication", "transparency", "peak-season"]
+      },
+      {
+        "date": "2025-10-08T09:15:00Z",
+        "type": "email",
+        "summary": "Customer appreciated quick resolution of STL-CMH routing issue last week. Specifically mentioned value of advance notice before SLA breach.",
+        "sentiment": "positive",
+        "tags": ["sla-management", "appreciation"]
+      },
+      {
+        "date": "2025-09-28T16:45:00Z",
+        "type": "meeting",
+        "summary": "Quarterly business review. Customer requested real-time visibility dashboard and proactive rerouting for high-priority shipments.",
+        "sentiment": "neutral",
+        "tags": ["visibility", "automation", "qbr"]
+      }
+    ]
+  },
+  {
+    "id": "NIKE",
+    "name": "Nike",
+    "contact": "shipping@nike.com",
+    "tier": "Platinum",
+    "preferredCommunication": "both",
+    "recentInteractions": [
+      {
+        "date": "2025-10-18T11:20:00Z",
+        "type": "chat",
+        "summary": "Quick check-in on seasonal product launch shipments. Customer confirmed all air freight should be treated as time-critical during product launches.",
+        "sentiment": "neutral",
+        "tags": ["product-launch", "time-critical", "air-freight"]
+      },
+      {
+        "date": "2025-10-10T13:00:00Z",
+        "type": "email",
+        "summary": "Customer praised proactive handling of West Coast port delays. Requested similar approach for all future disruptions affecting their lanes.",
+        "sentiment": "positive",
+        "tags": ["proactive", "praise", "disruption-management"]
+      },
+      {
+        "date": "2025-09-22T10:30:00Z",
+        "type": "call",
+        "summary": "Escalation regarding delayed shipment on ORD-SEA lane. Resolved with expedited reroute. Customer requested phone calls for critical issues.",
+        "sentiment": "concerned",
+        "tags": ["escalation", "phone-preferred", "critical-issues"]
+      }
+    ]
+  },
+  {
+    "id": "CHEWY",
+    "name": "Chewy.com",
+    "contact": "ops@chewy.com",
+    "tier": "Gold",
+    "preferredCommunication": "email",
+    "recentInteractions": [
+      {
+        "date": "2025-10-19T15:45:00Z",
+        "type": "email",
+        "summary": "Customer inquired about temperature-controlled shipping options. All pet food and medication shipments require consistent temperature monitoring.",
+        "sentiment": "neutral",
+        "tags": ["temperature-control", "pet-supplies", "special-handling"]
+      },
+      {
+        "date": "2025-10-12T08:30:00Z",
+        "type": "call",
+        "summary": "Positive feedback on handling of last month's weather delays. Customer appreciates detailed communication about alternative routes.",
+        "sentiment": "positive",
+        "tags": ["weather-delays", "communication", "appreciation"]
+      },
+      {
+        "date": "2025-10-03T14:15:00Z",
+        "type": "meeting",
+        "summary": "Monthly ops sync. Customer emphasized that customer satisfaction is their top priority - any delay impacts pet owners waiting for critical supplies.",
+        "sentiment": "neutral",
+        "tags": ["customer-focus", "urgency", "monthly-sync"]
+      }
+    ]
+  },
+  {
+    "id": "TARGET",
+    "name": "Target",
+    "contact": "supply@target.com",
+    "tier": "Platinum",
+    "preferredCommunication": "email",
+    "recentInteractions": [
+      {
+        "date": "2025-10-20T09:00:00Z",
+        "type": "email",
+        "summary": "Customer confirmed holiday inventory is now in transit. Requested priority handling and advance notice of any potential delays during this critical period.",
+        "sentiment": "neutral",
+        "tags": ["holiday-season", "inventory", "priority-handling"]
+      },
+      {
+        "date": "2025-10-14T16:30:00Z",
+        "type": "call",
+        "summary": "Discussion about expanding partnership to include same-day delivery options. Customer values speed and reliability above cost optimization.",
+        "sentiment": "positive",
+        "tags": ["expansion", "same-day", "partnership"]
+      },
+      {
+        "date": "2025-10-01T11:00:00Z",
+        "type": "meeting",
+        "summary": "Strategic planning session for Q4. Customer stressed importance of communication - they need to inform store managers about incoming shipment changes.",
+        "sentiment": "positive",
+        "tags": ["strategic-planning", "q4", "store-communications"]
+      }
+    ]
+  },
+  {
+    "id": "AMAZON",
+    "name": "Amazon",
+    "contact": "logistics@amazon.com",
+    "tier": "Platinum",
+    "preferredCommunication": "both",
+    "recentInteractions": [
+      {
+        "date": "2025-10-21T07:30:00Z",
+        "type": "email",
+        "summary": "Customer reported system integration working smoothly. Automated alerts are being received and processed correctly by their logistics platform.",
+        "sentiment": "positive",
+        "tags": ["integration", "automation", "systems"]
+      },
+      {
+        "date": "2025-10-17T13:45:00Z",
+        "type": "chat",
+        "summary": "Quick question about capacity on LAX-SEA air route. Customer planning to increase volume next week for Prime Day preparation.",
+        "sentiment": "neutral",
+        "tags": ["capacity-planning", "prime-day", "volume-increase"]
+      },
+      {
+        "date": "2025-10-09T10:15:00Z",
+        "type": "call",
+        "summary": "Customer requested faster escalation path for time-sensitive Prime shipments. Agreed on dedicated hotline for Prime-related issues.",
+        "sentiment": "neutral",
+        "tags": ["prime", "escalation", "dedicated-support"]
+      }
+    ]
+  }
+]

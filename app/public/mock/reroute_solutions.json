@@ -1,0 +1,82 @@
+[
+  {
+    "laneId": "STL-CMH-AIR",
+    "strategy": "TRUCK-VIA-ORD",
+    "deltaETAminutes": -75,
+    "addedCostUSD": 3100,
+    "capacityUsedPct": 42,
+    "notes": "Consolidate on two night trucks STL→ORD→CMH; priority dock slot in CMH. Avoids weather delays and provides guaranteed delivery window."
+  },
+  {
+    "laneId": "STL-CMH-AIR",
+    "strategy": "AIR-VIA-ATL",
+    "deltaETAminutes": -45,
+    "addedCostUSD": 4800,
+    "capacityUsedPct": 28,
+    "notes": "Reroute through Atlanta hub with LOG connections. Higher cost but faster alternative if weather clears."
+  },
+  {
+    "laneId": "STL-CMH-AIR",
+    "strategy": "AIR-VIA-SDF",
+    "deltaETAminutes": -90,
+    "addedCostUSD": 2800,
+    "capacityUsedPct": 35,
+    "notes": "Route through Louisville WorldPort hub with automated sort. Best cost/speed balance with minimal weather exposure."
+  },
+  {
+    "laneId": "SEA-ANC-AIR",
+    "strategy": "DELAY-24HR",
+    "deltaETAminutes": 360,
+    "addedCostUSD": 0,
+    "capacityUsedPct": 0,
+    "notes": "Wait for winter storm to pass. Weather expected to clear within 24 hours. No alternative route available for Alaska service."
+  },
+  {
+    "laneId": "ATL-MIA-AIR",
+    "strategy": "GROUND-EXPEDITED",
+    "deltaETAminutes": -60,
+    "addedCostUSD": 2200,
+    "capacityUsedPct": 55,
+    "notes": "Dedicated expedited ground service via I-95. Avoids tropical storm flight cancellations with guaranteed delivery."
+  },
+  {
+    "laneId": "ORD-EWR-AIR",
+    "strategy": "AIR-VIA-ATL",
+    "deltaETAminutes": -35,
+    "addedCostUSD": 3900,
+    "capacityUsedPct": 31,
+    "notes": "Connect through Atlanta to bypass Newark ground stop. Additional flight time but avoids ATC delays."
+  },
+  {
+    "laneId": "ORD-EWR-AIR",
+    "strategy": "AIR-VIA-STL",
+    "deltaETAminutes": -28,
+    "addedCostUSD": 4200,
+    "capacityUsedPct": 26,
+    "notes": "Route through St. Louis SuperHub with guaranteed capacity. Fastest alternative routing option."
+  },
+  {
+    "laneId": "DFW-LAX-AIR",
+    "strategy": "GROUND-VIA-PHX",
+    "deltaETAminutes": -20,
+    "addedCostUSD": 1800,
+    "capacityUsedPct": 48,
+    "notes": "Overnight ground via Phoenix hub. Reliable alternative during crew scheduling issues."
+  },
+  {
+    "laneId": "SEA-ORD-AIR",
+    "strategy": "AIR-VIA-DEN",
+    "deltaETAminutes": -30,
+    "addedCostUSD": 3400,
+    "capacityUsedPct": 33,
+    "notes": "Connect through Denver Mountain Hub. Avoids international cargo delays with dedicated domestic capacity."
+  },
+  {
+    "laneId": "DFW-ATL-AIR",
+    "strategy": "GROUND-EXPEDITED",
+    "deltaETAminutes": -45,
+    "addedCostUSD": 2900,
+    "capacityUsedPct": 52,
+    "notes": "Direct expedited ground service. Avoids aircraft maintenance issues with guaranteed schedule."
+  }
+]
